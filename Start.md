@@ -24,3 +24,5 @@ Mesh clients are often laptops, cell phones, and other wireless devices. Mesh ro
    - Meshtastic relies on a managed flooding approach (with hop‐limits and SNR‐based contention) for broadcast traffic, and uses next-hop caching for direct unicast messages rather than exchanging per-destination gradient metrics.
    - **Meshtastic’s Managed Flooding:** In Layer 3 (Multi-Hop Messaging), every node rebroadcasts a received packet (decrementing a HopLimit in the header) until the HopLimit reaches zero. Before forwarding, nodes listen briefly—and if they hear another rebroadcast, they suppress their own—to reduce redundant transmissions. A contention window sized by the Signal-to-Noise Ratio (SNR) gives farther nodes a higher chance to flood first, extending overall range
    - **Next-Hop Caching for Unicast:** For direct (unicast) messages, Meshtastic initially floods as above but then tracks which neighbor actually relayed the packet. On subsequent hops, only that “next-hop” forwards, falling back to flooding on failure
+
+### Next Page: [Routing Model](https://github.com/KaliAssistant/Radio_MESHLAB/wiki/Routing-Model)
