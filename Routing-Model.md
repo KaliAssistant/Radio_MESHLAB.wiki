@@ -88,3 +88,6 @@ Inspired by ideas like **Opportunistic Gradient Routing (OGR)** and **distance-v
 - Implement in Python/MCU/C++ with RadioLib support
 - Add visual simulator with GUI (e.g., Tkinter)
 - Optimize neighbor selection and gradient updates
+
+---
+### Next Page: [Protocol-Stack-define](https://github.com/KaliAssistant/Radio_MESHLAB/wiki/Protocol-Stack-define)
