@@ -17,6 +17,8 @@ Inspired by OSI, but customized for dynamic, resource-constrained, and opportuni
 | L4 | **RadioTCP** | Minimal reliable transport layer, with SAPUFR flags, basic ports (optional if needed) |
 | L5+ | **Application Layer** | User applications, sessions, data interpretation, encryption at session level |
 
+![img](./ORBIT_define.png)
+
 ---
 
 ## Why ORBIT?
