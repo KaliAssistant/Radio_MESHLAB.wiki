@@ -19,8 +19,15 @@ Inspired by ideas like **Opportunistic Gradient Routing (OGR)** and **distance-v
 - Each node stores a table of **known neighbors**, including:
   - Public key
   - Last seen timestamp
-  - Estimated hop distance
+  - hops limit
   - Link quality (optional)
+
+### 🔹 Remote Table
+- Each node stores a table of **known remote nodes**, including:
+  - Public key
+  - Last seen timestamp
+  - TTL (hop count)
+  - Next hop (forwarder or best node)
 
 ---
 
